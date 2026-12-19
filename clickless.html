@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,17 +7,16 @@
       <script>
     window.Offer18WebSDK.initializeUrlParam('tid');
 </script>
-<title>Clickless Shopping - Coupon Testing</title>
+<title>ShopMart - Coupon Testing</title>
 
 <style>
 * {
     box-sizing: border-box;
-    margin: 0;
-    padding: 0;
     font-family: Arial, sans-serif;
 }
 
 body {
+    margin: 0;
     background: #f4f5f8;
     color: #222;
 }
@@ -27,122 +25,89 @@ header {
     background: #171717;
     color: white;
     padding: 22px 8%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
 }
 
 header h2 {
+    margin: 0;
     color: #ffcc33;
 }
 
 .container {
-    max-width: 1000px;
-    margin: 40px auto;
+    max-width: 850px;
+    margin: 50px auto;
     padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 15px #00000010;
 }
 
 h1 {
-    margin-bottom: 10px;
-}
-
-.subtitle {
-    color: #666;
-    margin-bottom: 30px;
+    margin-top: 0;
 }
 
 .products {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    display: flex;
     gap: 20px;
+    flex-wrap: wrap;
 }
 
 .product {
-    background: white;
-    border-radius: 12px;
-    padding: 20px;
+    flex: 1;
+    min-width: 150px;
     text-align: center;
-    box-shadow: 0 3px 12px #00000010;
+    padding: 20px;
+    background: #f8f8f8;
+    border-radius: 10px;
 }
 
-.product .emoji {
-    font-size: 55px;
-    margin-bottom: 15px;
-}
-
-.product h3 {
-    margin-bottom: 10px;
+.emoji {
+    font-size: 45px;
 }
 
 .price {
-    font-size: 20px;
-    font-weight: bold;
     color: #16a36a;
-}
-
-.coupon-box {
-    background: white;
-    padding: 25px;
-    border-radius: 12px;
-    margin-top: 30px;
-    box-shadow: 0 3px 12px #00000010;
-}
-
-.coupon-box h2 {
-    margin-bottom: 15px;
-}
-
-.coupon-input {
-    display: flex;
-    gap: 10px;
+    font-weight: bold;
+    font-size: 20px;
 }
 
 input {
-    flex: 1;
-    padding: 14px;
+    width: 100%;
+    padding: 15px;
     border: 1px solid #ccc;
     border-radius: 6px;
     font-size: 16px;
-    min-width: 0;
+    margin: 15px 0;
 }
 
 button {
+    width: 100%;
+    padding: 16px;
     background: #171717;
     color: white;
     border: none;
-    padding: 14px 22px;
     border-radius: 6px;
-    cursor: pointer;
+    font-size: 16px;
     font-weight: bold;
+    cursor: pointer;
 }
 
 button:hover {
     background: #333;
 }
 
-#message {
-    margin-top: 15px;
+.success {
+    background: #e6f8ed;
+    color: #168448;
+    padding: 18px;
+    border-radius: 8px;
+    margin-bottom: 20px;
     font-weight: bold;
-}
-
-.summary {
-    background: white;
-    margin-top: 20px;
-    padding: 25px;
-    border-radius: 12px;
-}
-
-.summary p {
-    display: flex;
-    justify-content: space-between;
-    margin: 12px 0;
-}
-
-.total {
-    font-size: 21px;
-    font-weight: bold;
-    border-top: 1px solid #ddd;
-    padding-top: 15px;
+    text-align: center;
 }
 
 footer {
@@ -150,134 +115,108 @@ footer {
     padding: 25px;
     color: #777;
 }
-
-@media(max-width: 500px) {
-    .coupon-input {
-        flex-direction: column;
-    }
-}
 </style>
 </head>
 
 <body>
 
 <header>
-    <h2>SHOPMART</h2>
-    <span>🛒 My Shopping Cart</span>
+    <h2>SHOPMART 🛒</h2>
 </header>
 
 <div class="container">
 
-    <h1>Welcome to ShopMart!</h1>
-    <p class="subtitle">Shop your favorite products and test your coupons.</p>
+    <h1>Welcome to ShopMart</h1>
+    <p>Enjoy shopping with exclusive coupon offers!</p>
 
-    <div class="products">
+    <div class="card">
+        <h2>Our Products</h2>
 
-        <div class="product">
-            <div class="emoji">🎧</div>
-            <h3>Wireless Headphones</h3>
-            <p class="price">₹2,000</p>
+        <div class="products">
+            <div class="product">
+                <div class="emoji">🎧</div>
+                <h3>Headphones</h3>
+                <p class="price">₹2,000</p>
+            </div>
+
+            <div class="product">
+                <div class="emoji">⌚</div>
+                <h3>Smart Watch</h3>
+                <p class="price">₹3,000</p>
+            </div>
+
+            <div class="product">
+                <div class="emoji">👟</div>
+                <h3>Sports Shoes</h3>
+                <p class="price">₹2,500</p>
+            </div>
         </div>
-
-        <div class="product">
-            <div class="emoji">⌚</div>
-            <h3>Smart Watch</h3>
-            <p class="price">₹3,000</p>
-        </div>
-
-        <div class="product">
-            <div class="emoji">👟</div>
-            <h3>Sports Shoes</h3>
-            <p class="price">₹2,500</p>
-        </div>
-
     </div>
 
-    <div class="coupon-box">
-        <h2>🎁 Apply Coupon Code</h2>
-        <p style="margin-bottom:15px;color:#666;">
-            Enter your coupon code below to get a discount.
-        </p>
+    <div class="card">
 
-        <div class="coupon-input">
+        <div id="successMessage" style="display:none;"
+             class="success">
+            ✅ Coupon Accepted Successfully!
+        </div>
+
+        <h2>🎁 Apply Your Coupon</h2>
+
+        <form id="couponForm">
             <input
                 type="text"
                 id="coupon"
-                placeholder="Enter coupon code"
+                name="coupon"
+                placeholder="Enter your coupon code"
+                required
             >
 
-            <button onclick="applyCoupon()">
+            <button type="submit">
                 Clickless Coupon
             </button>
-        </div>
+        </form>
 
-        <p id="message"></p>
     </div>
 
-    <div class="summary">
+    <div class="card">
         <h2>Order Summary</h2>
-
-        <p>
-            <span>Subtotal</span>
-            <span>₹7,500</span>
-        </p>
-
-        <p>
-            <span>Discount</span>
-            <span id="discount">₹0</span>
-        </p>
-
-        <p class="total">
-            <span>Total</span>
-            <span id="total">₹7,500</span>
-        </p>
+        <p>Subtotal: ₹7,500</p>
+        <p>Discount: Applied</p>
+        <h2>Total: ₹7,500</h2>
     </div>
 
 </div>
 
 <footer>
-    © 2026 ShopMart | Clickless Coupon Testing Demo
+    © 2026 ShopMart - Shopping Demo
 </footer>
 
 <script>
-const subtotal = 7500;
+const form = document.getElementById("couponForm");
 
-function applyCoupon() {
-    const coupon = document.getElementById("coupon")
-        .value.trim().toUpperCase();
+form.addEventListener("submit", function(event) {
+    event.preventDefault();
 
-    const message = document.getElementById("message");
-    const discountElement = document.getElementById("discount");
-    const totalElement = document.getElementById("total");
+    const coupon = document.getElementById("coupon").value;
 
-    let discount = 0;
+    // Reload page with coupon acceptance status
+    sessionStorage.setItem("couponAccepted", "true");
+    sessionStorage.setItem("couponCode", coupon);
 
-    if (coupon === "SAVE10") {
-        discount = subtotal * 0.10;
-    }
-    else if (coupon === "SAVE20") {
-        discount = subtotal * 0.20;
-    }
-    else if (coupon === "FLAT500") {
-        discount = 500;
-    }
-    else {
-        message.style.color = "red";
-        message.innerText = "❌ Invalid coupon code!";
-        discountElement.innerText = "₹0";
-        totalElement.innerText = "₹7,500";
-        return;
-    }
+    window.location.reload();
+});
 
-    message.style.color = "green";
-    message.innerText = "✅ Coupon applied successfully!";
+// Display success after page reload
+if (sessionStorage.getItem("couponAccepted") === "true") {
+    document.getElementById("successMessage").style.display = "block";
 
-    discountElement.innerText = "₹" + discount.toLocaleString("en-IN");
-    totalElement.innerText =
-        "₹" + (subtotal - discount).toLocaleString("en-IN");
+    document.getElementById("coupon").value =
+        sessionStorage.getItem("couponCode");
+
+    sessionStorage.removeItem("couponAccepted");
 }
 </script>
-      window.Offer18WebSDK.trackConversion({
+     window.Offer18WebSDK.trackConversion({
         domain: 'testvalid.o18a.com',
         accountId: '3872',
         coupon: coupon,
@@ -293,3 +232,4 @@ function applyCoupon() {
 
 </body>
 </html>
+
