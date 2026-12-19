@@ -220,6 +220,27 @@ if (sessionStorage.getItem("couponAccepted") === "true") {
     sessionStorage.removeItem("couponAccepted");
 }
 </script>
+
+    <script>
+document.getElementById("clicklessCouponBtn").addEventListener("click", function () {
+
+    // Get Offer ID from input
+    //var offerId = document.getElementById("offerIdInput").value.trim();
+
+    // Get Coupon from input
+    var coupon = document.getElementById("couponInput").value.trim();
+
+    // Validate Offer ID
+    // if (!offerId) {
+    //     alert("Please enter an Offer ID.");
+    //     return;
+    // }
+
+    // Validate Coupon
+    if (!coupon) {
+        alert("Please enter a coupon code.");
+        return;
+    }
      window.Offer18WebSDK.trackConversion({
         domain: 'testvalid.o18a.com',
         accountId: '3872',
