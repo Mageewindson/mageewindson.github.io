@@ -4,6 +4,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://web-resources.offer18.net/sdk/web/WebSDK.js"></script>
+      <script>
+    window.Offer18WebSDK.initializeUrlParam('tid');
+</script>
 <title>Clickless Shopping - Coupon Testing</title>
 
 <style>
@@ -273,6 +277,19 @@ function applyCoupon() {
         "₹" + (subtotal - discount).toLocaleString("en-IN");
 }
 </script>
+      window.Offer18WebSDK.trackConversion({
+        domain: 'testvalid.o18a.com',
+        accountId: '3872',
+        coupon: coupon,
+        postbackType: 'pixel',
+        offerId: '21966891',
+        clickless_coupon: true,
+        allowMultiConversion: false,
+        conversionData: {
+           sale: '10',
+           payout: '5',
+        }
+    });
 
 </body>
 </html>
