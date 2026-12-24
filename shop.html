@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Featured Products</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f5f5f5;
+        margin: 0;
+        padding: 30px 15px;
+    }
+
+    .product-section {
+        max-width: 1100px;
+        margin: auto;
+    }
+
+    .product-section h2 {
+        text-align: center;
+        margin-bottom: 25px;
+        color: #222;
+    }
+
+    .product-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+    }
+
+    .product-card {
+        background: #fff;
+        border-radius: 12px;
+        padding: 15px;
+        text-align: center;
+        box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    }
+
+    .product-card img {
+        width: 100%;
+        height: 180px;
+        object-fit: contain;
+        margin-bottom: 12px;
+    }
+
+    .product-card h3 {
+        font-size: 17px;
+        color: #222;
+        margin: 8px 0;
+    }
+
+    .price {
+        font-size: 18px;
+        font-weight: bold;
+        color: #222;
+        margin: 12px 0;
+    }
+
+    .shop-btn {
+        display: block;
+        background: #007bff;
+        color: white;
+        padding: 12px;
+        text-decoration: none;
+        border-radius: 6px;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    .shop-btn:hover {
+        background: #0056b3;
+    }
+
+    @media (max-width: 768px) {
+        .product-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    @media (max-width: 450px) {
+        .product-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="product-section">
+    <h2>Featured Products</h2>
+
+    <div class="product-grid">
+
+        <!-- Product 1 -->
+        <div class="product-card">
+            <img src="https://placehold.co/300x200?text=Product+1" alt="Product 1">
+            <h3>Product Name 1</h3>
+            <p class="price">$29.99</p>
+            <a href="https://example.com/cta1"
+               class="shop-btn" target="_blank" rel="noopener noreferrer">
+               Shop Now
+            </a>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card">
+            <img src="https://placehold.co/300x200?text=Product+2" alt="Product 2">
+            <h3>Product Name 2</h3>
+            <p class="price">$39.99</p>
+            <a href="https://example.com/cta2"
+               class="shop-btn" target="_blank" rel="noopener noreferrer">
+               Shop Now
+            </a>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card">
+            <img src="https://placehold.co/300x200?text=Product+3" alt="Product 3">
+            <h3>Product Name 3</h3>
+            <p class="price">$49.99</p>
+            <a href="https://example.com/cta3"
+               class="shop-btn" target="_blank" rel="noopener noreferrer">
+               Shop Now
+            </a>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card">
+            <img src="https://placehold.co/300x200?text=Product+4" alt="Product 4">
+            <h3>Product Name 4</h3>
+            <p class="price">$59.99</p>
+            <a href="https://example.com/cta4"
+               class="shop-btn" target="_blank" rel="noopener noreferrer">
+               Shop Now
+            </a>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
